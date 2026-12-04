@@ -546,7 +546,7 @@ Content-Type: application/json
 
 参考：
 
-* [页面规则的未来](https://blog.cloudflare.com/future-of-page-rules-zh-cn)
+* [页面规则的未来](https://web.archive.org/web/20240619013058/https://blog.cloudflare.com/future-of-page-rules-zh-cn)
 * [Cloudflare API](https://developers.cloudflare.com/api/operations/page-rules-list-page-rules)
 
 

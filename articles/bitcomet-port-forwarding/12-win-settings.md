@@ -252,7 +252,7 @@ https://dudns.baidu.com/support/localdns/Address/index.html
 <img loading="lazy" src="../../images/bitcomet-port-forwarding-win-settings/test-large-packet-transfer-failure-2.webp" width="60%" />
 
 **答：** 可以先尝试刷新几次后再次进行测试或者是访问其他镜像站点  
-以排除测试网站自身的问题 [测试站点列表](http://testipv6.cn/mirrors.html.zh_CN)  
+以排除测试网站自身的问题 [测试站点列表](https://web.archive.org/web/http://testipv6.cn/mirrors.html.zh_CN)  
 
 **问：** 还是一样的错误 这和使用IPv6访问网页是非常缓慢有关系吗？  
  

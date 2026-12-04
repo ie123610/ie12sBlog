@@ -322,7 +322,7 @@ IP模式 改为 IPv6&IPv6 也有的显示为 IPv4/IP6
 * https://www.idcbest.com/idcnews/11007620.html
 * https://www.jb51.net/network/512428.html
 * https://www.v2ex.com/t/958813
-* https://cloud.tencent.com/developer/article/2154283
+* https://web.archive.org/web/20251229143243/https://cloud.tencent.com/developer/article/2154283
 * https://danteng.org/peking-unicom-epon-tewa-800e-bridged/
 * https://post.smzdm.com/p/a30eo9vr/
 * https://www.right.com.cn/FORUM/thread-4095899-1-1.html
