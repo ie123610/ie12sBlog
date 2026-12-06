@@ -319,7 +319,7 @@ netsh advfirewall firewall add rule name="All ICMP V6-OUT" protocol=icmpv6:any,a
 * https://www.tingtao.org/archives/1879.html
 * https://learn.microsoft.com/zh-CN/troubleshoot/windows-server/networking/configure-ipv6-in-windows#use-registry-key-to-configure-ipv6
 * https://zhuanlan.zhihu.com/p/621371177
-* https://hostloc.com/thread-1136973-1-2.html
+* https://web.archive.org/web/20260320153837/https://hostloc.com/thread-1136973-1-2.html
 * https://www.v2ex.com/t/914404
 * https://bbs.itzmx.com/forum.php?mod=viewthread&tid=101252
 * https://www.cloudflare.com/zh-cn/learning/network-layer/what-is-mtu/

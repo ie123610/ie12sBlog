@@ -138,8 +138,8 @@ Windows防火墙帮助手册中已说明了这种情况
 
 <img loading="lazy" src="../../images/win-firewall-block-IPv6/firewall-help.jpg" width="60%" />
 
-不过该手册在win10中已经不复存在 但有在线版本可以查看  
-详见：[链接](https://forsenergy.com/zh-cn/authfw/html/ee8441ab-55b4-4ce3-b658-d4e28320a010.htm)  
+不过该手册在win10中已经不复存在 但有在线版本可以查看 (已经失效) 详见：[链接]()  
+`https://forsenergy.com/zh-cn/authfw/html/ee8441ab-55b4-4ce3-b658-d4e28320a010.htm`  
 
 协议类型 保持默认 即任何  
 
@@ -204,8 +204,8 @@ netsh advfirewall firewall add rule name="谷歌浏览器-阻止IPv6-出站" dir
 
 参考
 
-* [IPv6测试-为何倾向 IPv4](http://testipv6.cn/faq_avoids_ipv6.html)
-* [win10有沒有辦法禁用指定軟件的ipv6鏈接](https://hostloc.com/thread-1136973-1-2.html)
+* [IPv6测试-为何倾向 IPv4](https://web.archive.org/web/http://testipv6.cn/faq_avoids_ipv6.html)
+* [win10有沒有辦法禁用指定軟件的ipv6鏈接](https://web.archive.org/web/20260320153837/https://hostloc.com/thread-1136973-1-2.html)
 * [如何禁止 Chrome 解析 IPv6 域名地址？](https://www.v2ex.com/t/914404)
 * [开启 IPv6 后网速变得很慢？可能是 PMTU 黑洞的问题](https://v2ex.com/t/800024)
 * [从原理到实践，彻底告别 IPv6 上网不稳定的问题](https://zhuanlan.zhihu.com/p/621371177)
