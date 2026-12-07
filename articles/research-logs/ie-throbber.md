@@ -184,7 +184,7 @@ IE 6 使用的 XP logo 动画则能达到 24 bit
 <a href="../../images/ie-throbber/raw_bitmap/ie3/ie3_x22.bmp">IE2_x22_BMP</a>  
 
 * IE 4.X  
-帧数量：43
+帧数量：43  
 <a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x38.bmp">IE4_x38_BMP</a>  
 <a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x26.bmp">IE4_x26_BMP</a> 
 <a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x22.bmp">IE4_x22_BMP</a> 
