@@ -138,7 +138,7 @@ Windows防火墙帮助手册中已说明了这种情况
 
 <img loading="lazy" src="../../images/win-firewall-block-IPv6/firewall-help.jpg" width="60%" />
 
-不过该手册在win10中已经不复存在 但有在线版本可以查看 (已经失效) 详见：[链接]()  
+不过该手册在win10中已经不复存在 但有在线版本可以查看 (已经失效) 详见：[链接](#)  
 `https://forsenergy.com/zh-cn/authfw/html/ee8441ab-55b4-4ce3-b658-d4e28320a010.htm`  
 
 协议类型 保持默认 即任何  

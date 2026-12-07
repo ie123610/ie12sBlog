@@ -227,6 +227,6 @@ IE 6 版本为 25 FPS
 * [Add effects to animated GIFs](https://ezgif.com/effects)
 * [Internet Explorer 4 01 with SP1 Install and Hands On - YouTube](https://www.youtube.com/watch?v=gDtJqrFJdiA)
 * [An Introduction to the World Wide Web Using NCSA Mosaic (1080p Upscale) - YouTube](https://www.youtube.com/watch?v=1_zZzGCG2Y8)
-* [{VP} - Branding/Internet Explorer](http://www.virtualplastic.net/html/logo_thr.html)
+* [VP - Branding/Internet Explorer](http://www.virtualplastic.net/html/logo_thr.html)
 * [Animated GIF Images - Browsers](https://madsenworld.dk/anigif/browsers.htm)
 * [Download Old Versions of Internet Explorer - OldVersion.com](https://www.oldversion.com/software/internet-explorer/)
