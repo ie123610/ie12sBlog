@@ -73,7 +73,7 @@ IE 1 1.5 和 2 中的动画在颜色上略有不同
 转换后的MP4：  
 
 <video width="288" height="260" controls preload="metadata" loop >
-  <source src="../../images/ie-throbber/CD/ANIM.mp4" type="video/mp4">
+  <source src="../../images/ie-throbber/CD/ANIM.mp4" type="video/mp4"/>
   您的浏览器不支持 HTML5 video 标签。
 </video>
 
