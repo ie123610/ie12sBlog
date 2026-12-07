@@ -39,22 +39,16 @@ IE 浏览器在 1.0 中就已经有这个加载动画了 当然早期的 IE 浏�
 IE 1 1.5 和 2 中的动画在颜色上略有不同  
 
 **IE 1**  
-<p>
 <img src="../../images/ie-throbber/animated/ie1/ie1_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie1/ie1_x23.gif"/>
-</p>
 
 **IE 1.5**  
-<p>
 <img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x23.gif"/>
-</p>
 
 **IE 2**  
-<p>
 <img src="../../images/ie-throbber/animated/ie2/ie2_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie2/ie2_x23.gif"/>
-</p>
 
 ### IE 3.x
 
@@ -164,10 +158,10 @@ Resource Hacker 无法打开这些 16 位程序 可以换 32 位版本的 IE
 
 ### 已提取的原始资源
 
-除了 IE 2.0 中的动画只有 4bit 色深外 其他的版本都至少有 8 bit
+除了 IE 2.0 中的动画只有 4bit 色深外 其他的版本都至少有 8 bit  
 IE 6 使用的 XP logo 动画则能达到 24 bit  
 
-此处附上已经提取的原始资源:
+此处附上已经提取的原始资源:  
 
 * IE 1  
 帧数量：18  
