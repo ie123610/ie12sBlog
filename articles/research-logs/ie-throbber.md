@@ -39,16 +39,22 @@ IE 浏览器在 1.0 中就已经有这个加载动画了 当然早期的 IE 浏�
 IE 1 1.5 和 2 中的动画在颜色上略有不同  
 
 **IE 1**  
+<p>
 <img src="../../images/ie-throbber/animated/ie1/ie1_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie1/ie1_x23.gif"/>
+</p>
 
 **IE 1.5**  
+<p>
 <img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x23.gif"/>
+</p>
 
 **IE 2**  
+<p>
 <img src="../../images/ie-throbber/animated/ie2/ie2_x50.gif"/>
 <img src="../../images/ie-throbber/animated/ie2/ie2_x23.gif"/>
+</p>
 
 ### IE 3.x
 
