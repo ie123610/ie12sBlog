@@ -105,15 +105,15 @@ IE 4.x 的加载动画应该和 3.x 时期是一样的
 
 APNG版本：  
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.apng">
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.apng">
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.apng">
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.apng"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.apng"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.apng"/>
 
 WEBP版本：
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.webp">
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.webp">
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.webp">
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.webp"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.webp"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.webp"/>
 
 
 ### IE 7+
