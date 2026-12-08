@@ -39,8 +39,8 @@ IE 浏览器在 1.0 中就已经有这个加载动画了 当然早期的 IE 浏�
 IE 1 1.5 和 2 中的动画在颜色上略有不同  
 
 **IE 1**  
-<img src="../../images/ie-throbber/animated/ie1/ie1_x50.gif"/>
-<img src="../../images/ie-throbber/animated/ie1/ie1_x23.gif"/>
+<img src="../../images/ie-throbber/animated/ie1/ie1_x50.gif" alt="ie1_x50" width="50" height="50" data-no-inject />
+<img src="../../images/ie-throbber/animated/ie1/ie1_x23.gif" alt="ie1_x23" width="23" height="23" data-no-inject />
 
 **IE 1.5**  
 <img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x50.gif"/>
@@ -183,13 +183,13 @@ IE 6 使用的 XP logo 动画则能达到 24 bit
 <a href="../../images/ie-throbber/raw_bitmap/ie3/ie3_x26.bmp">IE2_x26_BMP</a>  
 <a href="../../images/ie-throbber/raw_bitmap/ie3/ie3_x22.bmp">IE2_x22_BMP</a>  
 
-* IE 4.X  
+* IE 4.x  
 帧数量：43  
 <a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x38.bmp">IE4_x38_BMP</a>  
-<a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x26.bmp">IE4_x26_BMP</a> 
-<a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x22.bmp">IE4_x22_BMP</a> 
+<a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x26.bmp">IE4_x26_BMP</a>  
+<a href="../../images/ie-throbber/raw_bitmap/ie4/ie4_x22.bmp">IE4_x22_BMP</a>  
 
-* IE 5.0  
+* IE 5.x  
 帧数量：41  
 <a href="../../images/ie-throbber/raw_bitmap/ie5/ie5_x38.bmp">IE5_x38_BMP</a>  
 <a href="../../images/ie-throbber/raw_bitmap/ie5/ie5_x26.bmp">IE5_x26_BMP</a>  
