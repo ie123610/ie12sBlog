@@ -43,12 +43,12 @@ IE 1 1.5 和 2 中的动画在颜色上略有不同
 <img src="../../images/ie-throbber/animated/ie1/ie1_x23.gif" alt="ie1_x23" width="23" height="23" data-no-inject />
 
 **IE 1.5**  
-<img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x50.gif"/>
-<img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x23.gif"/>
+<img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x50.gif" alt="ie1.5_x50" width="50" height="50" data-no-inject />
+<img src="../../images/ie-throbber/animated/ie1.5/ie1.5_x23.gif" alt="ie1.5_x50" width="23" height="23" data-no-inject />
 
 **IE 2**  
-<img src="../../images/ie-throbber/animated/ie2/ie2_x50.gif"/>
-<img src="../../images/ie-throbber/animated/ie2/ie2_x23.gif"/>
+<img src="../../images/ie-throbber/animated/ie2/ie2_x50.gif" alt="ie2_x50" width="50" height="50" data-no-inject />
+<img src="../../images/ie-throbber/animated/ie2/ie2_x23.gif" alt="ie2_x50" width="23" height="23" data-no-inject />
 
 ### IE 3.x
 
@@ -58,9 +58,9 @@ IE 1 1.5 和 2 中的动画在颜色上略有不同
 动画为 地球与 IE 浏览器图标之间的旋转渐变切换  
 具有 x38 x26 x22 三种尺寸  (x22的版本是从 IE 4.01 中提取的)  
 
-<img src="../../images/ie-throbber/animated/ie3/ie3_x38.gif"/>
-<img src="../../images/ie-throbber/animated/ie3/ie3_x26.gif"/>
-<img src="../../images/ie-throbber/animated/ie3/ie3_x22.gif"/>
+<img src="../../images/ie-throbber/animated/ie3/ie3_x38.gif" alt="ie3_x38" width="38" height="38" data-no-inject />
+<img src="../../images/ie-throbber/animated/ie3/ie3_x26.gif" alt="ie3_x26" width="26" height="26" data-no-inject />
+<img src="../../images/ie-throbber/animated/ie3/ie3_x22.gif" alt="ie3_x22" width="22" height="22" data-no-inject />
 
 
 #### CD 特别内容
@@ -86,17 +86,17 @@ IE 4.x 的加载动画应该和 3.x 时期是一样的
 其与未来 5.x 版本中的样式非常接近但不完全一样  
 由于是从 IE 4.01 中提取出来的 这里依然算在 IE 4.X 中  
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x38.gif"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x26.gif"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x22.gif"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x38.gif" alt="ie4_x38" width="38" height="38" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x26.gif" alt="ie4_x26" width="26" height="26" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie4/ie4_x22.gif" alt="ie4_x22" width="22" height="22" data-no-inject />
 
 ### IE 5.x
 
 与 IE 3 基本相同 但将动画中的 IE logo 部分替换成了win 9x logo  
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x38.gif"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x26.gif"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x22.gif"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x38.gif" alt="ie5_x38" width="38" height="38" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x26.gif" alt="ie5_x26" width="26" height="26" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie5/ie5_x22.gif" alt="ie5_x22" width="22" height="22" data-no-inject />
 
 ### IE 6
 
@@ -105,15 +105,15 @@ IE 4.x 的加载动画应该和 3.x 时期是一样的
 
 APNG版本：  
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.apng"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.apng"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.apng"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.apng" alt="ie6_x38" width="38" height="38" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.apng" alt="ie6_x26" width="26" height="26" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.apng" alt="ie6_x22" width="22" height="22" data-no-inject />
 
 WEBP版本：
 
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.webp"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.webp"/>
-<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.webp"/>
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x38_24bit.webp" alt="ie6_x38" width="38" height="38" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x26_24bit.webp" alt="ie6_x26" width="26" height="26" data-no-inject />
+<img loading="lazy" src="../../images/ie-throbber/animated/ie6/ie6_x22_24bit.webp" alt="ie6_x22" width="22" height="22" data-no-inject />
 
 
 ### IE 7+
