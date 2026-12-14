@@ -69,10 +69,10 @@ IE 1 1.5 和 2 中的动画在颜色上略有不同
 有一个名为 ANIM.AVI 的安装动画 其前半部分和浏览器中的加载动画是一致的  
 相当于提供了一个分辨率更高的版本  
 
-原始 AVI 文件：[链接](../../images/ie-throbber/CD/ANIM.AVI)  
+原始 AVI 文件：<a href="../../images/ie-throbber/CD/ANIM.AVI">链接</a>  
 转换后的MP4：  
 
-<video width="288" height="260" controls preload="metadata" loop >
+<video width="288" height="260" controls preload="metadata" >
   <source src="../../images/ie-throbber/CD/ANIM.mp4" type="video/mp4"/>
   您的浏览器不支持 HTML5 video 标签。
 </video>
