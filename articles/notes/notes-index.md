@@ -16,6 +16,7 @@
 * [废弃方案-使用lucky端口转发固定STUN穿透端口](废弃方案-使用lucky端口转发固定STUN穿透端口.md)
 * [小米路由支持更多IPv6获取方式](./小米路由更多IPv6获取方式.md)
 * [Route64 IPv6 隧道](./route64.md)
+* [使用 Wayback Mach 维护失效外链](./external-broken-links.md)
 
 ---
 

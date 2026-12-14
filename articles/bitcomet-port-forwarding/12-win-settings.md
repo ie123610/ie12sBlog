@@ -252,7 +252,7 @@ https://dudns.baidu.com/support/localdns/Address/index.html
 <img loading="lazy" src="../../images/bitcomet-port-forwarding-win-settings/test-large-packet-transfer-failure-2.webp" width="60%" />
 
 **答：** 可以先尝试刷新几次后再次进行测试或者是访问其他镜像站点  
-以排除测试网站自身的问题 [测试站点列表](http://testipv6.cn/mirrors.html.zh_CN)  
+以排除测试网站自身的问题 [测试站点列表](https://web.archive.org/web/http://testipv6.cn/mirrors.html.zh_CN)  
 
 **问：** 还是一样的错误 这和使用IPv6访问网页是非常缓慢有关系吗？  
  
@@ -319,7 +319,7 @@ netsh advfirewall firewall add rule name="All ICMP V6-OUT" protocol=icmpv6:any,a
 * https://www.tingtao.org/archives/1879.html
 * https://learn.microsoft.com/zh-CN/troubleshoot/windows-server/networking/configure-ipv6-in-windows#use-registry-key-to-configure-ipv6
 * https://zhuanlan.zhihu.com/p/621371177
-* https://hostloc.com/thread-1136973-1-2.html
+* https://web.archive.org/web/20260320153837/https://hostloc.com/thread-1136973-1-2.html
 * https://www.v2ex.com/t/914404
 * https://bbs.itzmx.com/forum.php?mod=viewthread&tid=101252
 * https://www.cloudflare.com/zh-cn/learning/network-layer/what-is-mtu/

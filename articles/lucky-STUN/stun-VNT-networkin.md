@@ -225,7 +225,7 @@ VNT Github 项目地址：[链接](https://github.com/vnt-dev/vnt/releases)
 但还不能还不能访问物理局域网需要设置**子网代理**  
 **在服务端侧的客户端设置转发出口**  
 
-本教程中设置的是 “点对网” 式的组网方法 参考说明：[链接](https://rustvnt.com/guide/advanced.html#%E5%9B%9B%E3%80%81%E7%82%B9%E5%AF%B9%E7%BD%91)  
+本教程中设置的是 “点对网” 式的组网方法 参考说明：[链接](https://web.archive.org/web/https://rustvnt.com/guide/advanced.html#%E5%9B%9B%E3%80%81%E7%82%B9%E5%AF%B9%E7%BD%91)  
 即虚拟局域网中的设备可以通过转发  
 访问物理局域网中的 没有加入虚拟局域网的设备  
 
@@ -237,7 +237,7 @@ VNT Github 项目地址：[链接](https://github.com/vnt-dev/vnt/releases)
 
 但是若想要让物理局域网中未加入虚拟网络的设备  
 主动的访问虚拟局域网中的设备 就需要配置更多的内容了  
-详见：[链接](https://rustvnt.com/guide/advanced.html#%E5%85%AB%E3%80%81%E6%B5%81%E9%87%8F%E7%BB%9F%E8%AE%A1)  
+详见：[链接](https://web.archive.org/web/https://rustvnt.com/guide/advanced.html#%E5%85%AB%E3%80%81%E6%B5%81%E9%87%8F%E7%BB%9F%E8%AE%A1)  
 
 
 #### 其他设置
@@ -292,7 +292,7 @@ STUN规则的设置方法可以参考之前的教程
 更新TXT记录的方法详见之前的教程 [链接](./update-TXT-record-on-cf-and-dynv6.md)  
 
 记录内容格式`IP:port` 示例：`1.2.3.4:8342`  
-详见：[链接](https://rustvnt.com/guide/server.html#%E8%BF%9E%E6%8E%A5%E8%87%AA%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
+详见：[链接](https://web.archive.org/web/20250426085910/https://rustvnt.com/guide/server.html#%E8%BF%9E%E6%8E%A5%E8%87%AA%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 **示例**  
 <img loading="lazy" src="../../images/stun-VNT-networkin/vnt-update-txt-record-1.webp" width="60%" />
